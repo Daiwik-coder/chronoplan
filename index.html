@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoPlan | Your Premium Timetable Planner</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="ChronoPlan is a sleek, glassmorphic timetable planner app to help you organize your daily tasks, study schedules, and life goals with ease.">
+    <meta name="keywords" content="task, planner, timetable, schedule, productivity, app, chronoplan">
+    <meta name="author" content="ChronoPlan Team">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1 class="glow-text">ChronoPlan</h1>
+            <p class="subtitle">Organize your time with elegance</p>
+        </header>
+
+        <section class="planner-box">
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="What's next on your schedule?" aria-label="Task name">
+                <input type="time" id="timeInput" aria-label="Task time">
+                <button id="addBtn" class="primary-btn">Add Task</button>
+            </div>
+
+            <div class="timetable-container">
+                <div class="timetable-header">
+                    <span>Task</span>
+                    <span>Time</span>
+                    <span>Action</span>
+                </div>
+                <div id="taskList" class="task-list">
+                    <!-- Tasks will appear here -->
+                    <div class="empty-state">No tasks planned yet. Add one to get started!</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
